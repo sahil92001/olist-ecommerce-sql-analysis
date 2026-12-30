@@ -28,10 +28,14 @@ BigQuery (SQL), VS Code, Git/GitHub
 
 
 
-## Data notes and limitations
+## Limitations
 - **Currency used**: Brazilian Real(BRL) and is consistent throughout
 - **Incomplete months:** The first and last months of the dataset are incomplete (for example, 2018-09 has only 11 days of orders), so monthly trends are read from the full months in between.
 - **Uncategorized products:**  Revenue findings cover only products that have a category and translation in the translation table. Products with no category or translation are excluded from category-level results. Products without category make up for around 170727 revenue which is around 1.3% of total 13.2M.
+
+
+
+## Data notes
 - **Review scores (Q4):** the reviews are considered per order so order can have multiple items and multiple categories which will share the same review.
 - **Order status (Q4):** orders status is not filtered for delivered only so other status can bring down rating.
 - **Minimum sample (Q4):** Minimum review per category is set to 50.
@@ -51,7 +55,7 @@ BigQuery (SQL), VS Code, Git/GitHub
 
 
 ## Key Findings
-- **Q1*** 97% orders are delivered which is maximum with only .62% orders cancelled suggesting a high fulfilment rate.
+- **Q1** 97% orders are delivered which is maximum with only .62% orders cancelled suggesting a high fulfilment rate.
 - **Q2** Monthly orders grew from 800 on 2017-01 to 6512 on 2018-08 peaking at 2017-11 with 7544 orders.
 - **Q3** Health beauty has highest revenue of 9.45% and toys is at number 10 with 3.61%, and total revenue of top 10 categories is 63.28%.
 - **Q4** books_general_interest has highest score of 4.46 with 508 reviews and lowest is office_furniture with a score of 3.62 with 1268 reviews
@@ -61,7 +65,7 @@ BigQuery (SQL), VS Code, Git/GitHub
 - **Q8** 2997 out of 96096 ordered more than once which is around 3.1% of total customers, suggesting that most customers are one-time buyers. 
 - **Q9** Average rating is 4.1, top 5 sellers make up for 7.71% of total revenue with average rating of 4.01.
 - **Q10**  Highest growth percentage is seen in october 2017 recording a growth of 112.72%. Biggest drop of -26.9% is seen in december 2017.
-
+- Found that the top 10 product categories generate 63% of delivered revenue, São Paulo accounts for 42% of orders, and only 3.1% of customers ordered more than once, pointing to retention as a growth gap.
 
 
 ## SQL skills used
